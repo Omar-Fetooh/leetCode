@@ -87,6 +87,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0901-online-stock-span](https://github.com/Omar-Fetooh/leetCode/tree/master/0901-online-stock-span) |
 | [0937-online-stock-span](https://github.com/Omar-Fetooh/leetCode/tree/master/0937-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Omar-Fetooh/leetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Omar-Fetooh/leetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1544-make-the-string-great](https://github.com/Omar-Fetooh/leetCode/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Omar-Fetooh/leetCode/tree/master/1598-crawler-log-folder) |
 ## Greedy
@@ -184,6 +185,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [1046-last-stone-weight](https://github.com/Omar-Fetooh/leetCode/tree/master/1046-last-stone-weight) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Omar-Fetooh/leetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Omar-Fetooh/leetCode/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/Omar-Fetooh/leetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1550-three-consecutive-odds](https://github.com/Omar-Fetooh/leetCode/tree/master/1550-three-consecutive-odds) |
 | [1598-crawler-log-folder](https://github.com/Omar-Fetooh/leetCode/tree/master/1598-crawler-log-folder) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Omar-Fetooh/leetCode/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
@@ -720,6 +722,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 ## Simulation
 |  |
 | ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/Omar-Fetooh/leetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/Omar-Fetooh/leetCode/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Omar-Fetooh/leetCode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Omar-Fetooh/leetCode/tree/master/2558-take-gifts-from-the-richest-pile) |
