@@ -21,6 +21,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Omar-Fetooh/leetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/Omar-Fetooh/leetCode/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Omar-Fetooh/leetCode/tree/master/0049-group-anagrams) |
+| [0091-decode-ways](https://github.com/Omar-Fetooh/leetCode/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/Omar-Fetooh/leetCode/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/Omar-Fetooh/leetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Omar-Fetooh/leetCode/tree/master/0165-compare-version-numbers) |
@@ -51,6 +52,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0062-unique-paths](https://github.com/Omar-Fetooh/leetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Omar-Fetooh/leetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Omar-Fetooh/leetCode/tree/master/0064-minimum-path-sum) |
+| [0091-decode-ways](https://github.com/Omar-Fetooh/leetCode/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/Omar-Fetooh/leetCode/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Omar-Fetooh/leetCode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Omar-Fetooh/leetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
