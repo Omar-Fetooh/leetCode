@@ -189,6 +189,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0922-sort-array-by-parity-ii](https://github.com/Omar-Fetooh/leetCode/tree/master/0922-sort-array-by-parity-ii) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Omar-Fetooh/leetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Omar-Fetooh/leetCode/tree/master/0973-k-closest-points-to-origin) |
+| [0986-interval-list-intersections](https://github.com/Omar-Fetooh/leetCode/tree/master/0986-interval-list-intersections) |
 | [0994-rotting-oranges](https://github.com/Omar-Fetooh/leetCode/tree/master/0994-rotting-oranges) |
 | [1002-find-common-characters](https://github.com/Omar-Fetooh/leetCode/tree/master/1002-find-common-characters) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Omar-Fetooh/leetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -489,6 +490,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0876-middle-of-the-linked-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0917-boats-to-save-people](https://github.com/Omar-Fetooh/leetCode/tree/master/0917-boats-to-save-people) |
 | [0922-sort-array-by-parity-ii](https://github.com/Omar-Fetooh/leetCode/tree/master/0922-sort-array-by-parity-ii) |
+| [0986-interval-list-intersections](https://github.com/Omar-Fetooh/leetCode/tree/master/0986-interval-list-intersections) |
 | [1894-merge-strings-alternately](https://github.com/Omar-Fetooh/leetCode/tree/master/1894-merge-strings-alternately) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Omar-Fetooh/leetCode/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Omar-Fetooh/leetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -772,4 +774,8 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Omar-Fetooh/leetCode/tree/master/0300-longest-increasing-subsequence) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/Omar-Fetooh/leetCode/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
