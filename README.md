@@ -33,6 +33,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0678-valid-parenthesis-string](https://github.com/Omar-Fetooh/leetCode/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Omar-Fetooh/leetCode/tree/master/0692-top-k-frequent-words) |
 | [1002-find-common-characters](https://github.com/Omar-Fetooh/leetCode/tree/master/1002-find-common-characters) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Omar-Fetooh/leetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Omar-Fetooh/leetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Omar-Fetooh/leetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/Omar-Fetooh/leetCode/tree/master/1544-make-the-string-great) |
@@ -110,6 +111,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0846-hand-of-straights](https://github.com/Omar-Fetooh/leetCode/tree/master/0846-hand-of-straights) |
 | [0917-boats-to-save-people](https://github.com/Omar-Fetooh/leetCode/tree/master/0917-boats-to-save-people) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Omar-Fetooh/leetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Omar-Fetooh/leetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Omar-Fetooh/leetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Omar-Fetooh/leetCode/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Omar-Fetooh/leetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -457,6 +459,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0347-top-k-frequent-elements](https://github.com/Omar-Fetooh/leetCode/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Omar-Fetooh/leetCode/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/Omar-Fetooh/leetCode/tree/master/0692-top-k-frequent-words) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Omar-Fetooh/leetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Omar-Fetooh/leetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Omar-Fetooh/leetCode/tree/master/2287-rearrange-characters-to-make-target-string) |
 ## Quickselect
