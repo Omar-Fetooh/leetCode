@@ -32,6 +32,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0567-permutation-in-string](https://github.com/Omar-Fetooh/leetCode/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Omar-Fetooh/leetCode/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Omar-Fetooh/leetCode/tree/master/0692-top-k-frequent-words) |
+| [0944-delete-columns-to-make-sorted](https://github.com/Omar-Fetooh/leetCode/tree/master/0944-delete-columns-to-make-sorted) |
 | [1002-find-common-characters](https://github.com/Omar-Fetooh/leetCode/tree/master/1002-find-common-characters) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Omar-Fetooh/leetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Omar-Fetooh/leetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -190,6 +191,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0912-sort-an-array](https://github.com/Omar-Fetooh/leetCode/tree/master/0912-sort-an-array) |
 | [0917-boats-to-save-people](https://github.com/Omar-Fetooh/leetCode/tree/master/0917-boats-to-save-people) |
 | [0922-sort-array-by-parity-ii](https://github.com/Omar-Fetooh/leetCode/tree/master/0922-sort-array-by-parity-ii) |
+| [0944-delete-columns-to-make-sorted](https://github.com/Omar-Fetooh/leetCode/tree/master/0944-delete-columns-to-make-sorted) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Omar-Fetooh/leetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Omar-Fetooh/leetCode/tree/master/0973-k-closest-points-to-origin) |
 | [0986-interval-list-intersections](https://github.com/Omar-Fetooh/leetCode/tree/master/0986-interval-list-intersections) |
@@ -783,6 +785,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Omar-Fetooh/leetCode/tree/master/0300-longest-increasing-subsequence) |
+| [0944-delete-columns-to-make-sorted](https://github.com/Omar-Fetooh/leetCode/tree/master/0944-delete-columns-to-make-sorted) |
 ## Sweep Line
 |  |
 | ------- |
