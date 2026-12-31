@@ -484,6 +484,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Omar-Fetooh/leetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Omar-Fetooh/leetCode/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0061-rotate-list) |
+| [0086-partition-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Omar-Fetooh/leetCode/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/Omar-Fetooh/leetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0143-reorder-list) |
@@ -628,6 +629,7 @@ Created with :heart: by [LeetPush](https://github.com/husamahmud/LeetPush)
 | [0025-reverse-nodes-in-k-group](https://github.com/Omar-Fetooh/leetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0086-partition-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Omar-Fetooh/leetCode/tree/master/0092-reverse-linked-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Omar-Fetooh/leetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Omar-Fetooh/leetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
